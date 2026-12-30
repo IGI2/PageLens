@@ -6,9 +6,9 @@ struct PageLensApp: App {
         #if os(macOS)
         Window("PageLens", id: "main") {
             ContentView()
-                .frame(minWidth: 420, idealWidth: 480, minHeight: 480, idealHeight: 680)
+                .frame(minWidth: 420, idealWidth: 480, minHeight: 480, idealHeight: 760)
         }
-        .defaultSize(width: 480, height: 680)
+        .defaultSize(width: 480, height: 760)
         #else
         WindowGroup {
             ContentView()
