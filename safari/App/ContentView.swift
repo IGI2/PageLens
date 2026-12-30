@@ -47,14 +47,20 @@ struct ContentView: View {
     #else
     private static let turnOnSteps: [LocalizedStringKey] = [
         "Open a web page in Safari.",
-        "Tap the button at the left of the address, then **Manage Extensions**.",
+        isPad
+            ? "Tap the puzzle piece at the right of the address. If you see a menu, choose **Manage Extensions**."
+            : "Tap the button at the left of the address, then **Manage Extensions**.",
         "Turn on **PageLens**.",
     ]
     private static let measureSteps: [LocalizedStringKey] = [
         "Open a web page in Safari.",
-        "Tap the button at the left of the address, then **PageLens**.",
+        isPad
+            ? "Tap the puzzle piece at the right of the address, then **PageLens**."
+            : "Tap the button at the left of the address, then **PageLens**.",
         "If Safari asks, allow PageLens on the page.",
     ]
+    /// Safari on iPad has a button of its own for extensions. On iPhone they are in the page menu.
+    private static let isPad = UIDevice.current.userInterfaceIdiom == .pad
     #endif
 }
 
