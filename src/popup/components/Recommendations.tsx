@@ -1,5 +1,6 @@
 import { formatBytes } from '@/lib/format'
 import type { Recommendation, RecommendationImpact } from '@/core/types'
+import { StatusIcon } from './StatusIcon'
 
 const IMPACT_STYLE: Record<RecommendationImpact, string> = {
   high: 'bg-eco-e/10 text-eco-e',
@@ -25,15 +26,18 @@ export function Recommendations({ items, expanded = false }: Props) {
       <h2 className="text-sm font-semibold">Recommendations</h2>
 
       {items.length === 0 ? (
-        <p className="rounded-ij-md border border-ij-border bg-ij-muted p-3 text-sm text-ij-text-secondary">
-          ✅ No major issues detected. Nicely optimized.
+        <p className="flex items-center gap-2 rounded-ij-md border border-ij-border bg-ij-muted p-3 text-sm text-ij-text-secondary safari:border-transparent">
+          <span className="text-ij-success">
+            <StatusIcon shape="check" />
+          </span>
+          No major issues detected. Nicely optimized.
         </p>
       ) : (
         <ul className="flex flex-col gap-1.5">
           {items.map((rec) => (
             <li
               key={rec.id}
-              className="overflow-hidden rounded-ij-md border border-ij-border"
+              className="overflow-hidden rounded-ij-md border border-ij-border safari:border-transparent safari:bg-ij-card"
             >
               <details className="group" open={expanded}>
                 <summary className="flex cursor-pointer list-none items-center gap-2 p-2.5 text-sm">

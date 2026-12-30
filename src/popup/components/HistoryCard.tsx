@@ -199,7 +199,7 @@ export function HistoryCard({ history, onTurnOn, onTurnOff }: Props) {
   }
 
   return (
-    <section className="flex flex-col gap-2 rounded-ij-md border border-ij-border p-3 text-xs text-ij-text-secondary">
+    <section className="flex flex-col gap-2 rounded-ij-md border border-ij-border safari:border-transparent safari:bg-ij-card p-3 text-xs text-ij-text-secondary">
       <h2 className="text-sm font-semibold text-ij-text">
         Compare with last time
       </h2>
@@ -213,7 +213,7 @@ export function HistoryCard({ history, onTurnOn, onTurnOff }: Props) {
           <button
             type="button"
             onClick={() => run(onTurnOn)}
-            className="self-start rounded-ij-sm border border-ij-border px-2 py-1 font-medium text-ij-primary transition-colors hover:border-ij-primary"
+            className="self-start rounded-ij-sm border border-ij-border px-2 py-1 safari:rounded-full safari:border-transparent safari:bg-ij-surface safari:px-3 font-medium text-ij-primary transition-colors hover:border-ij-primary"
           >
             Turn on
           </button>

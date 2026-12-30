@@ -20,7 +20,7 @@ export function CachedFilesNotice({ count, onReload }: Props) {
       <button
         type="button"
         onClick={onReload}
-        className="self-start rounded-ij-sm border border-ij-border px-2 py-1 font-medium text-ij-primary transition-colors hover:border-ij-primary"
+        className="self-start rounded-ij-sm border border-ij-border px-2 py-1 safari:rounded-full safari:border-transparent safari:bg-ij-muted safari:px-3 font-medium text-ij-primary transition-colors hover:border-ij-primary"
       >
         Reload and measure everything ↻
       </button>

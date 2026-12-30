@@ -18,6 +18,15 @@ All notable changes to PageLens are documented here. The format is based on
   computer.
 - The report's text at the bottom is no longer split between two pages in
   Safari, and in Safari the report says where that browser saves a PDF.
+- **In Safari the popup looks more like macOS and iOS,** with filled groups and
+  round buttons. The other browsers keep the outlined cards.
+- The green-hosting result has a drawn icon instead of an emoji, in every
+  browser and in the report.
+
+### Fixed
+
+- On a Mac, Safari put the cursor in **Monthly visits** and selected the number
+  as soon as the popup opened, so the next key press replaced it.
 
 ## [1.5.0] - 2026-12-30
 

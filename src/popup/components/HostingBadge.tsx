@@ -1,14 +1,15 @@
 import type { HostingResult } from '@/core/types'
+import { StatusIcon } from './StatusIcon'
 
 const CONFIG = {
-  green: { icon: '✅', label: 'Green hosted', className: 'text-ij-success' },
+  green: { icon: 'check', label: 'Green hosted', className: 'text-ij-success' },
   unknown: {
-    icon: '⚪',
+    icon: 'question',
     label: 'Hosting unknown',
     className: 'text-ij-text-tertiary',
   },
   'not-green': {
-    icon: '❌',
+    icon: 'cross',
     label: 'Not green hosted',
     className: 'text-ij-error',
   },
@@ -18,8 +19,10 @@ export function HostingBadge({ hosting }: { hosting: HostingResult }) {
   const { icon, label, className } = CONFIG[hosting.status]
   return (
     <div className="flex items-center gap-2 text-sm">
-      <span aria-hidden>{icon}</span>
-      <span className={`font-medium ${className}`}>{label}</span>
+      <span className={`flex items-center gap-2 font-medium ${className}`}>
+        <StatusIcon shape={icon} />
+        {label}
+      </span>
       {hosting.hostedBy && (
         <span
           className="truncate text-xs text-ij-text-tertiary"

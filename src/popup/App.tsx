@@ -63,7 +63,7 @@ export function App() {
                 monthlyVisits: visits ?? state.snapshot.carbon.monthlyVisits,
               })
             }
-            className="ml-auto rounded-ij-sm border border-ij-border px-2 py-1 text-xs font-medium text-ij-primary transition-colors hover:border-ij-primary"
+            className="ml-auto rounded-ij-sm border border-ij-border px-2 py-1 safari:rounded-full safari:border-transparent safari:bg-ij-muted safari:px-3 text-xs font-medium text-ij-primary transition-colors hover:border-ij-primary"
           >
             PDF report
           </button>

@@ -1,6 +1,6 @@
 export function Methodology() {
   return (
-    <details className="rounded-ij-md border border-ij-border text-sm">
+    <details className="rounded-ij-md border border-ij-border safari:border-transparent safari:bg-ij-card text-sm">
       <summary className="cursor-pointer list-none p-2.5 font-semibold">
         How this is calculated
       </summary>

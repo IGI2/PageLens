@@ -56,6 +56,10 @@
   --font-mono: var(--ij-font-mono), ui-monospace, monospace;
 }
 
+/* The popup in Safari: filled groups and round buttons, as in macOS itself. The
+   other browsers and the report keep the outlined cards. */
+@custom-variant safari (&:where([data-browser='safari'] *));
+
 @layer base {
   /* Tailwind 4 dropped Preflight's `button { cursor: pointer }`. The scan-mode
      toggle is a real <button> and looked clickable before the upgrade; this

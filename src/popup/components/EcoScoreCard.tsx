@@ -26,7 +26,7 @@ interface Props {
 
 export function EcoScoreCard({ score, hiddenFiles, fileCount }: Props) {
   return (
-    <section className="flex flex-col gap-3 rounded-ij-md border border-ij-border p-3">
+    <section className="flex flex-col gap-3 rounded-ij-md border border-ij-border safari:border-transparent safari:bg-ij-card p-3">
       <div className="flex items-center gap-3">
         <div
           className={`grid h-14 w-14 shrink-0 place-items-center rounded-ij-md text-3xl font-bold text-white ${GRADE_BG[score.grade]}`}
