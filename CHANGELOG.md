@@ -4,7 +4,25 @@ All notable changes to PageLens are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/), and this project adheres to
 [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.5.0] - 2026-12-30
+
+### Added
+
+- **PDF report:** a button in the popup opens the result as a report in a new
+  tab, ready to save as a PDF and pass on (#6). It has the Eco Score, the CO₂
+  estimate, green hosting, page weight and every recommendation, and says what
+  is missing from the figures. The page's address is written without anything
+  after a "?". PageLens keeps the report in memory until the browser closes,
+  and one from an incognito window only until it has been shown.
+
+### Fixed
+
+- **A good grade for a page that was hardly measured.** When ten files or
+  more, and at least a quarter of the page's, hide their size, PageLens now
+  says next to the grade that the score is probably too high, and how many
+  files are missing. The score itself is worked out as before.
+- The recommendations said "0 B" about files that hide their size. They now say
+  "size unknown", or how many are missing from the size.
 
 ### Internal
 

@@ -1,6 +1,6 @@
 # PageLens — Privacy Policy
 
-_Last updated: 24 December 2026_
+_Last updated: 30 December 2026_
 
 Canonical version: https://pagelens.iamjarl.com/privacy.html
 
@@ -39,6 +39,12 @@ Stored locally via the Chrome Storage API, never uploaded:
   the best-practices score. PageLens keeps up to 20 results per page and 100
   pages, and nothing from incognito windows. **Turn off and delete saved
   results** in the popup deletes all of them.
+
+If you open a **PDF report**, its figures and the page's address are kept in the
+browser's memory, not on disk, until you close the browser. A report from an
+incognito window is kept only until it has been shown. The report itself shows
+the address without anything after a "?". A PDF you save is a file of your own,
+and PageLens sends it nowhere.
 
 ## Data sharing & sale
 
