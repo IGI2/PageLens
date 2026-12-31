@@ -15,9 +15,7 @@ See the carbon footprint of any web page, an actionable A–F Eco Score, right i
 </p>
 
 <p>
-  <img src="docs/images/pagelens.webp" alt="The PageLens popup over an example travel site: grade A, 90 out of 100, 0.19 g of CO₂ per view, green hosted, 1.5 MB, and one fix to make first, compressing oversized images." width="760">
-  <br>
-  <em>PageLens on an example page, shown here in Safari.</em>
+  <img src="store-assets/screenshot-1-1280x800.png" alt="See any page's carbon footprint. The PageLens popup grading a page A, 86 out of 100, at 0.24 g of CO₂ per view on a green host, with its page weight and a fix to make first." width="640">
 </p>
 
 PageLens takes the bytes your browser recorded while loading the page you're on and estimates the CO₂ of one view with [CO2.js](https://www.thegreenwebfoundation.org/co2-js/) and the Sustainable Web Design model. It asks [The Green Web Foundation](https://www.thegreenwebfoundation.org/) whether the site's host runs on green energy, then gives the page an A–F Eco Score and a list of what to fix first, such as oversized images or heavy JavaScript. It's an estimate from an open model, not a measurement, made for developers, designers and sustainability teams who want lighter pages. The page is analyzed in your browser, and the only thing about it that leaves is its hostname, for the green-hosting check.
@@ -90,10 +88,11 @@ click **Load unpacked**, and select the `dist/` folder.
 
 **Load it in Safari on a Mac:** run `npm run package:safari`. In **Safari →
 Settings → Advanced**, turn on **Show features for web developers**. Then, in
-**Developer**, click **Add Temporary Extension…** and select the `dist-safari/`
-folder. Safari removes it when you quit or after 24 hours. The deep scan isn't in
-this build, because Safari lacks the API for it. For the Mac, iPhone and iPad app,
-see [docs/RELEASING.md](docs/RELEASING.md).
+**Developer**, click **Add Temporary Extension…**. The extension isn't signed, so
+Safari asks you to allow that first. Then select the `dist-safari/` folder. Safari
+removes the extension when you quit or after 24 hours. The deep scan isn't in this
+build, because Safari lacks the API for it. For the Mac, iPhone and iPad app, see
+[docs/RELEASING.md](docs/RELEASING.md).
 
 ### Project structure
 
